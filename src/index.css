@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+@theme {
+  /* --- GUTMANN FARBPALETTE --- */
+  
+  /* Das Salbei-Grün  */
+  --color-gutmann-green: #668272; 
+
+  /* Das Limonen-Gelb (Button Farbe) */
+  --color-gutmann-lime: #ebf150; 
+  --color-gutmann-lime-hover: #1b251e;
+
+  /* Das Dunkelgrün/Schwarz */
+  --color-gutmann-dark: #1b251e;
+
+  /* Das helle Creme/Beige */
+  --color-gutmann-cream: #f8f3ee; 
+
+  /* Typografie */
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Lato", Arial, sans-serif;
+
+  /* Radius: Im Bild sind die Buttons stark abgerundet (Pillen-Form)! */
+  --radius-btn: 9999px; 
+}
+
+/* Global Styles */
+body {
+  /* Hintergrund der ganzen Seite eher Creme, damit es weich wirkt */
+  @apply bg-gutmann-cream text-gutmann-dark font-sans antialiased;
+}
+
+/* --- BUTTON KLASSEN --- */
+
+/* Der "Contact us" Button aus dem Bild (Limonen-Gelb mit dunklem Text) */
+.btn-primary {
+  @apply bg-gutmann-lime text-gutmann-dark px-8 py-3 font-sans font-bold text-sm hover:bg-gutmann-lime-hover transition-all duration-300 shadow-sm;
+  border-radius: var(--radius-btn);
+}
+
+/* Sekundär-Button (z.B. für "Zurück") - Dezent im Salbei-Look */
+.btn-secondary {
+  @apply border-2 border-gutmann-green text-gutmann-green px-8 py-3 font-sans font-bold text-sm hover:bg-gutmann-green hover:text-white transition-all duration-300;
+  border-radius: var(--radius-btn);
+}
